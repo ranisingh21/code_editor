@@ -178,7 +178,6 @@ export default function ContestPage() {
               <th style={{ padding: "12px", textAlign: "center" }}>
                 Total Submissions
               </th>
-              <th style={{ padding: "12px", textAlign: "center" }}>Accuracy</th>
             </tr>
           </thead>
          <tbody>
@@ -227,11 +226,6 @@ export default function ContestPage() {
       </td>
       <td style={{ padding: "12px", textAlign: "center" }}>
         {problem.totalSubmissions}
-      </td>
-      <td style={{ padding: "12px", textAlign: "center" }}>
-        <span style={{ color: "#007bff", fontWeight: "600" }}>
-          {problem.accuracy.toFixed(2)}%
-        </span>
       </td>
     </tr>
   ))}
